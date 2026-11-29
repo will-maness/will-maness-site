@@ -1,5 +1,5 @@
 ---
-title: "fix(chess): tournament picker overflows mobile by 251px and defaults to an unsupported event"
+title: "fix(chess): tournament picker overflows mobile and defaults to an unsupported event"
 labels: bug, mobile
 ---
 
@@ -30,3 +30,9 @@ Two issues on `/work/chess` on production, 2026-11-22:
 
 - [ ] `/work/chess` has no horizontal overflow from the select at 390px
 - [ ] The default selection renders standings/pairings, not the unsupported message, whenever any supported tournament exists
+
+**Update (2026-11-29 re-check):** still reproduces. The overflow depends on
+the longest broadcast name in the list, so it changes week to week: today
+the `<select>` ends at 497px ("London Chess Classic 2026: C…"), so the page
+scrolls sideways by 107px instead of 251px. The fix is the same: give the
+select `w-full max-w-full` instead of letting it size to its content.
