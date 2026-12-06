@@ -1,10 +1,39 @@
-# QA issue drafts — 2026-07-11 (re-confirmed 2026-07-18, 2026-07-25)
+# QA issue drafts
 
-Draft GitHub issues from the hiring-manager QA pass in
-`docs/qa/2026-07-11-hiring-manager-qa.md`. Nothing here has been filed as a
-real issue yet — review and approve in this PR first, then file whichever
-ones you want tracked (title/labels are in each file's frontmatter, ready to
-copy into `gh issue create` or the GitHub UI).
+Draft GitHub issues from the hiring-manager QA passes. Nothing here is a
+filed issue yet. Review and approve them in the PR first, then file the ones
+you want tracked (the title and labels are in each file's frontmatter).
+
+## 2026-12-06 pass — drafts 10–22 (new, awaiting review)
+
+From `docs/qa/2026-12-06-hiring-manager-qa.md`, run against live production.
+
+| # | Title | Priority |
+| - | ----- | -------- |
+| 10 | "Book a call" links to an unclaimed Cal.com username (404) | High |
+| 11 | Flagship moat essay is a published placeholder ("9 min read") | High |
+| 12 | Chess Tracker fails entirely when one Lichess PGN request is rate-limited | High |
+| 13 | Vendor intelligence pipeline has produced no new data since Jun 21 | High |
+| 14 | EmberBrief shows "current conditions" from Jun 6 | High |
+| 15 | Pipeline Dashboard reports stale and failing pipelines as healthy | High |
+| 16 | Boston 311: 0.0d median close times, empty breakdown, 3 of "nine" depts | Medium |
+| 17 | Every page scrolls horizontally on mobile (footer row) | Medium |
+| 18 | Add canonical URLs and use the www host consistently | Medium |
+| 19 | `/work/vendor_feed` renders every entity in one unpaginated page | Low |
+| 20 | Social links are hardcoded; GitHub handle ≠ repo owner | Low |
+| 21 | Metadata polish: 404 title, `/work` description | Low |
+| 22 | Consider: site reads as paused (freshness signals) | Low / discussion |
+
+**Recommended order:** fix 10 and 11 first (both sit on the conversion path
+and are quick), then 15 (so the dashboard stops reporting false health), then
+13, 14, and 12.
+
+---
+
+## 2026-07-11 pass — drafts 01–09 (historical)
+
+**Status as of 2026-12-06:** 01–08 are fixed on `main` and verified on
+production (#234–#241 merged). 09 is still an open editorial call.
 
 **2026-07-18 follow-up:** re-verified all 9 against current `main` — see
 `docs/qa/2026-07-18-hiring-manager-qa.md`. All still open and unfixed; 04 and

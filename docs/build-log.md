@@ -4,6 +4,10 @@ A running record of meaningful units of work. Each entry is two to four sentence
 
 ---
 
+## 2026-12-06 — Hiring-manager QA pass against live production
+
+Crawled every sitemap route on www.willmaness.com at desktop and mobile widths and cross-checked findings against source. All of the 07-25 findings are fixed on prod. The new findings are mostly decay: the chess, vendor-feed, EmberBrief, and 311 widgets are broken or stale; the Pipeline Dashboard reports all of them as healthy; the Cal.com booking link is dead; and the flagship essay is still a placeholder. Report: `docs/qa/2026-12-06-hiring-manager-qa.md`. Issue drafts 10–22: `docs/qa/issue-drafts/`.
+
 ## 2026-07-28 — Palette Slices 5 & 6: swatch-picker input and polish pass
 
 **Built.** Split the palette app's color input into two tabs behind a new `ColorInput` — the existing hex field, and a new `SwatchGrid` rendering every color in the active season's `colors[]`. Both modes report through one `onChange`, so a tapped swatch and a typed hex are indistinguishable to the engine. Added `use-copy-hex`, a shared copy-with-feedback hook keyed by caller-supplied id (so a color appearing in two swatches only confirms on the one clicked); result-card blocks copy on click, and in the picker the swatch selects while its hex caption copies, since one tap can't do both.
